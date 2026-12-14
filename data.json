@@ -1,0 +1,120 @@
+{
+  "profile": {
+    "name": "Daveram A",
+    "headline": "AI-Native Full Stack Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "experienceYears": 1,
+    "experienceMonths": 11,
+    "email": "daveram4529a@gmail.com",
+    "phone": "+91-9789101866",
+    "linkedin": "https://www.linkedin.com/in/daveram-a-a45176265",
+    "github": "https://github.com/Daveram1714",
+    "portfolio": "https://daveram1714.github.io/portfolio/",
+    "skills": [
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "TypeScript",
+      "Express.js",
+      "MySQL",
+      "MongoDB",
+      "Redis",
+      "Prisma",
+      "Docker",
+      "MCP",
+      "AI agents"
+    ]
+  },
+  "applications": [
+    {
+      "id": "a1",
+      "company": "Freshworks",
+      "role": "Full Stack Engineer",
+      "place": "Chennai · Hybrid",
+      "date": "Today",
+      "stage": "Applied",
+      "tone": "blue",
+      "mark": "F",
+      "color": "#e8f1ff"
+    },
+    {
+      "id": "a2",
+      "company": "Zoho",
+      "role": "Software Developer",
+      "place": "Chennai · On-site",
+      "date": "Yesterday",
+      "stage": "Interview",
+      "tone": "violet",
+      "mark": "Z",
+      "color": "#fff0e9"
+    },
+    {
+      "id": "a3",
+      "company": "Sarvam AI",
+      "role": "Product Engineer",
+      "place": "Bengaluru · Hybrid",
+      "date": "Jun 12",
+      "stage": "Shortlisted",
+      "tone": "green",
+      "mark": "S",
+      "color": "#e8f6ef"
+    },
+    {
+      "id": "a4",
+      "company": "Razorpay",
+      "role": "Frontend Engineer",
+      "place": "Bengaluru · Hybrid",
+      "date": "Jun 10",
+      "stage": "Applied",
+      "tone": "blue",
+      "mark": "R",
+      "color": "#eff0ff"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j1",
+      "title": "Full Stack Developer",
+      "company": "Kovai.co",
+      "place": "Coimbatore · Hybrid",
+      "tags": [
+        "React",
+        "Node.js",
+        "TypeScript"
+      ],
+      "match": 96
+    },
+    {
+      "id": "j2",
+      "title": "Software Engineer II",
+      "company": "Freshworks",
+      "place": "Chennai · Hybrid",
+      "tags": [
+        "Next.js",
+        "Node.js",
+        "SaaS"
+      ],
+      "match": 91
+    },
+    {
+      "id": "j3",
+      "title": "Full Stack Engineer",
+      "company": "Rocketlane",
+      "place": "Remote · India",
+      "tags": [
+        "React",
+        "TypeScript",
+        "AI"
+      ],
+      "match": 88
+    }
+  ],
+  "companies": [
+    "Freshworks",
+    "Zoho",
+    "Sarvam AI",
+    "Razorpay",
+    "Kovai.co",
+    "Rocketlane"
+  ]
+}
